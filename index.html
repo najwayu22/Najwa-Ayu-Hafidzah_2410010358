@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Admin </title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <h1 class="header-title">Dashboard Admin </h1>
+      <div class="user-info">
+        <button id="dark-mode" class="dark-toggle">🌙 Mode Gelap</button>
+        <a href="#" class="logout-btn">Logout</a>
+      </div>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar" id="sidebar">
+        <h2>Menu Utama</h2>
+        <a href="#" class="menu-item">🏠 Dashboard</a>
+        <a href="#" class="menu-item">👥 Users</a>
+        <a href="#" class="menu-item">📦 Products</a>
+        <a href="#" class="menu-item">📊 Reports</a>
+        <a href="#" class="menu-item">⚙️ Settings</a>
+      </aside>
+
+      <main class="main-content">
+        <div class="content-wrapper">
+          <h2 class="content-title">Selamat Datang, Najwa!</h2>
+          <p>
+            Halaman ini menampilkan data pengguna, produk, dan penjualan harian
+          dengan tampilan interaktif untuk memantau aktivitas sistem secara
+          real-time.
+          </p>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <h3>Total Users</h3>
+              <p>1,230</p>
+            </div>
+            <div class="stat-card">
+              <h3>Total Products</h3>
+              <p>567</p>
+            </div>
+            <div class="stat-card">
+              <h3>Sales Today</h3>
+              <p>34</p>
+            </div>
+          </div>
+
+          <div class="galeri-container">
+             <h2>Galeri Pemandangan</h2>
+        <img
+          id="gambarBesar"
+          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500"
+          alt="Pemandangan Danau Luas"
+        />
+        <p id="deskripsiGambar">Pemandangan Danau Luas</p>
+        
+
+        <div class="thumbnails">
+          <img
+            class="thumbnail"
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=100"
+            alt="Pemandangan Danau Luas"
+          />
+          <img
+            class="thumbnail"
+            src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=100"
+            alt="Hutan Berkabut dari Atas"
+          />
+          <img
+            class="thumbnail"
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=100"
+            alt="Gunung dengan Danau Biru"
+          />
+          <img
+            class="thumbnail"
+            src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=100"
+            alt="Air Terjun di Antara Bebatuan"
+          />
+        </div>
+      </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer>
+      <p>Copyright © 2025 | Najwa Ayu</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
